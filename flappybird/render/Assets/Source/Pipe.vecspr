@@ -1,0 +1,168 @@
+{
+  "Root": {
+    "Name": "Root",
+    "IsVisible": true,
+    "Position": {
+      "X": 0,
+      "Y": 0
+    },
+    "Geometry": {
+      "Points": [],
+      "Color": {
+        "R": 255,
+        "G": 255,
+        "B": 255,
+        "A": 255
+      }
+    },
+    "Modifiers": [],
+    "Children": [
+      {
+        "Name": "Pipe",
+        "IsVisible": true,
+        "Position": {
+          "X": 2,
+          "Y": -4
+        },
+        "Geometry": {
+          "Points": [
+            {
+              "X": -1.5,
+              "Y": 0.75
+            },
+            {
+              "X": 0.5,
+              "Y": 0.75
+            },
+            {
+              "X": 0.5,
+              "Y": -51
+            },
+            {
+              "X": -1.5,
+              "Y": -51
+            }
+          ],
+          "Color": {
+            "R": 30,
+            "G": 188,
+            "B": 115,
+            "A": 255
+          }
+        },
+        "Modifiers": [
+          {
+            "Name": "Outline",
+            "Parameters": [
+              0.125,
+              {
+                "R": 0,
+                "G": 0,
+                "B": 0,
+                "A": 255
+              }
+            ]
+          },
+          {
+            "Name": "Mirror",
+            "Parameters": [
+              {
+                "Path": "1"
+              }
+            ]
+          }
+        ],
+        "Children": [
+          {
+            "Name": "Top",
+            "IsVisible": true,
+            "Position": {
+              "X": 0,
+              "Y": 0
+            },
+            "Geometry": {
+              "Points": [
+                {
+                  "X": -2,
+                  "Y": -0.25
+                },
+                {
+                  "X": -2,
+                  "Y": 1
+                },
+                {
+                  "X": 1,
+                  "Y": 1
+                },
+                {
+                  "X": 1,
+                  "Y": -0.25
+                }
+              ],
+              "Color": {
+                "R": 11,
+                "G": 138,
+                "B": 143,
+                "A": 255
+              }
+            },
+            "Modifiers": [
+              {
+                "Name": "Round",
+                "Parameters": [
+                  0.125,
+                  1
+                ]
+              },
+              {
+                "Name": "Outline",
+                "Parameters": [
+                  0.125,
+                  {
+                    "R": 0,
+                    "G": 0,
+                    "B": 0,
+                    "A": 255
+                  }
+                ]
+              },
+              {
+                "Name": "Mirror",
+                "Parameters": [
+                  {
+                    "Path": "1"
+                  }
+                ]
+              }
+            ],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "Name": "Mirror",
+        "IsVisible": true,
+        "Position": {
+          "X": 0,
+          "Y": 0
+        },
+        "Geometry": {
+          "Points": [
+            {
+              "X": 2,
+              "Y": -0
+            }
+          ],
+          "Color": {
+            "R": 255,
+            "G": 255,
+            "B": 255,
+            "A": 255
+          }
+        },
+        "Modifiers": [],
+        "Children": []
+      }
+    ]
+  }
+}
